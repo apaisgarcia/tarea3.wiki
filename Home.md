@@ -67,5 +67,5 @@ $ git pull origin master
 
 Accedemos a GitHub y creamos un repositorio nuevo llamado "cheatsheet" y en este caso lo hacemos público.
 
-
+![imagen](https://user-images.githubusercontent.com/71660964/95489909-c123e980-0997-11eb-9129-f1811ea83d48.png)
 
