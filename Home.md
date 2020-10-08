@@ -16,5 +16,7 @@ con esto lo que vamos a conseguir es hacer un seguimiento de un archivo, hacer u
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95476890-0b04d380-0988-11eb-9c6e-5b265dcecb71.png)
 
+El archivo en GitHub quedaría de esta manera:
 
+![imagen](https://user-images.githubusercontent.com/71660964/95477906-26241300-0989-11eb-8f78-b9c61c39b2d5.png)
 
