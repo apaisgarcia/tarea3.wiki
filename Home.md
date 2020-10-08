@@ -100,3 +100,31 @@ creamos un nuevo archivo y lo subimos a nuestro proyecto <nuevo.html>
 ![imagen](https://user-images.githubusercontent.com/71660964/95495427-b66d5280-099f-11eb-8811-41be0f678bce.png)
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95495769-2da2e680-09a0-11eb-9c7b-08ee470d81fc.png)
+```sh
+$ git fetch origin
+
+```
+
+![imagen](https://user-images.githubusercontent.com/71660964/95496344-f7b23200-09a0-11eb-91b7-9c181f5386e1.png)
+
+```sh
+$ git diff origin/master
+
+
+```
+Vemos la diferencia en los archivos
+
+![imagen](https://user-images.githubusercontent.com/71660964/95496388-0b5d9880-09a1-11eb-8c5d-48a22c00c8e3.png)
+
+**anotación
+
+```sh
+$ git pull =git fetch + git merge
+```
+Se pueden ver los servidores remotes que se tienen configurados 
+
+```sh
+$ git remote -v
+```
+
+```
