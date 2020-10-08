@@ -89,9 +89,11 @@ $ git remote add <url>
 $ git remote -v
 
 ```
+![imagen](https://user-images.githubusercontent.com/71660964/95494172-c5530580-099d-11eb-9a93-f74c97e811a1.png)
+
+Ahora vamos a realizar push de mi repositorio local al repositorio remoto  de GitHub
 
 
-Ahora vamos a 
 
 
 
