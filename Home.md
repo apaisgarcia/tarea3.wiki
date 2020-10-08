@@ -99,4 +99,4 @@ creamos un nuevo archivo y lo subimos a nuestro proyecto <nuevo.html>
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95495427-b66d5280-099f-11eb-8811-41be0f678bce.png)
 
-
+![imagen](https://user-images.githubusercontent.com/71660964/95495769-2da2e680-09a0-11eb-9c7b-08ee470d81fc.png)
