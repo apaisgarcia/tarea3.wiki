@@ -65,7 +65,18 @@ $ git pull origin master
 
 ## Crear repositorios desde GitHub
 
-Accedemos a GitHub y creamos un repositorio nuevo llamado "cheatsheet" y en este caso lo hacemos público.
+Accedemos a GitHub y creamos un repositorio nuevo llamado "cheatsheet1" y en este caso lo hacemos público.7
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95489909-c123e980-0997-11eb-9129-f1811ea83d48.png)
 
+y ahora haremos un push sobre un repositorio existente
+
+![imagen](https://user-images.githubusercontent.com/71660964/95490171-28419e00-0998-11eb-921d-66535265080d.png)
+
+
+```sh
+$ git remote add origin <url>
+$ git push -u origin master
+
+
+```
