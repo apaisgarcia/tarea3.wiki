@@ -118,11 +118,7 @@ Vemos la diferencia en los archivos
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95496388-0b5d9880-09a1-11eb-8c5d-48a22c00c8e3.png)
 
-**anotación
 
-```sh
-$ git pull =git fetch + git merge
-```
 Se pueden ver los servidores remotes que se tienen configurados 
 
 ```sh
@@ -130,3 +126,9 @@ $ git remote -v
 ```
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95496897-c84ff500-09a1-11eb-9636-c282ace74511.png)
+
+_*anotación_
+
+```sh
+$ git pull =git fetch + git merge
+```
