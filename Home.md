@@ -89,7 +89,7 @@ $ git remote add origin git2github.com:luet/\cheatsheet1.git
 $ git remote -v
 
 ```
-![imagen](https://user-images.githubusercontent.com/71660964/95491279-afdbdc80-0999-11eb-9821-e415e7215335.png)
+
 
 
 
