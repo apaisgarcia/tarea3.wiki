@@ -93,6 +93,7 @@ $ git remote -v
 
 Ahora vamos a realizar push de mi repositorio local al repositorio remoto  de GitHub
 
+![imagen](https://user-images.githubusercontent.com/71660964/95494532-5a55fe80-099e-11eb-9d9d-15d2af633629.png)
 
 
 
