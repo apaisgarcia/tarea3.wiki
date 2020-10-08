@@ -20,3 +20,11 @@ El archivo en GitHub quedaría de esta manera:
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95477906-26241300-0989-11eb-8f78-b9c61c39b2d5.png)
 
+Creamos una nueva rama -> la llamamos devel y nos posicionamos en ella para crear un archivo llamado " rama.html"
+```sh
+$ git branch devel
+$ git log --oneline --decorate
+$ git checkout devel
+```
+
+![imagen](https://user-images.githubusercontent.com/71660964/95478830-55874f80-098a-11eb-9609-ef6f1ebd5ad7.png)
