@@ -34,4 +34,5 @@ Creamos un archivo en master llamado cod05.html
 ![imagen](https://user-images.githubusercontent.com/71660964/95479500-245b4f00-098b-11eb-98c5-d8b94863afde.png)
 
 
+![imagen](https://user-images.githubusercontent.com/71660964/95479844-8320c880-098b-11eb-9b00-0a83fcd74d72.png)
 
