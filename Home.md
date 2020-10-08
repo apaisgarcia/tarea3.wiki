@@ -40,3 +40,10 @@ Vemos como va quedando en GitHub
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95479959-a186c400-098b-11eb-86a4-5b4149679644.png)
 
+Aquí lo vemos desde la terminal
+
+```sh
+$ git log --all --oneline --decorate --graph
+
+```
+![imagen](https://user-images.githubusercontent.com/71660964/95480479-3d183480-098c-11eb-82fe-798268257c32.png)
