@@ -28,3 +28,10 @@ $ git checkout devel
 ```
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95478830-55874f80-098a-11eb-9609-ef6f1ebd5ad7.png)
+
+Creamos un archivo en master llamado cod05.html
+
+![imagen](https://user-images.githubusercontent.com/71660964/95479500-245b4f00-098b-11eb-98c5-d8b94863afde.png)
+
+
+
