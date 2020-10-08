@@ -54,3 +54,6 @@ Ahora realizo un commit desde mi GitHub y así actualizo mi repositorio del orde
 $ git pull origin master
 
 ```
+Realizo primero el cambio -> 
+
+![imagen](https://user-images.githubusercontent.com/71660964/95481094-e828ee00-098c-11eb-9e73-250b0b990453.png)
