@@ -33,6 +33,9 @@ Creamos un archivo en master llamado cod05.html
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95479500-245b4f00-098b-11eb-98c5-d8b94863afde.png)
 
+Vemos como va quedando en GitHub
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95479844-8320c880-098b-11eb-9b00-0a83fcd74d72.png)
 
+
+![imagen](https://user-images.githubusercontent.com/71660964/95479959-a186c400-098b-11eb-86a4-5b4149679644.png)
