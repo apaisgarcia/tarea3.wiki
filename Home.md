@@ -98,3 +98,5 @@ Ahora vamos a realizar push de mi repositorio local al repositorio remoto  de Gi
 creamos un nuevo archivo y lo subimos a nuestro proyecto <nuevo.html>
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95495427-b66d5280-099f-11eb-8811-41be0f678bce.png)
+
+
