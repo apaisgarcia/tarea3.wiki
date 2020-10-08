@@ -127,4 +127,4 @@ Se pueden ver los servidores remotes que se tienen configurados
 $ git remote -v
 ```
 
-```
+![imagen](https://user-images.githubusercontent.com/71660964/95496897-c84ff500-09a1-11eb-9636-c282ace74511.png)
