@@ -1,5 +1,5 @@
 
-# Tarea 3 
+# Tarea 2
 
 
 Vamos a crear varios commits en la rama master para empezar a trabajar con la tarea.
@@ -62,3 +62,10 @@ $ git pull origin master
 
 ```
 ![imagen](https://user-images.githubusercontent.com/71660964/95481416-4524a400-098d-11eb-8da3-92fc254ae54e.png)
+
+## Crear repositorios des GitHub
+
+Accedemos a GitHub y creamos un repositorio nuevo llamado "cheatsheet" y en este caso lo hacemos público.
+
+
+
