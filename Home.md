@@ -14,7 +14,7 @@ $ git add <nombre_archivo>
 $ git commit -m "comentario"
 $ git push origin master
 ```
-con esto lo que vamos a conseguir es hacer un seguimiento de un archivo, hacer un commit con su respectivo comentario "m" y subirlo a la rama master.
+Con esto lo que vamos a conseguir es hacer un seguimiento de un archivo, hacer un commit con su respectivo comentario "m" y subirlo a la rama master.
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95476890-0b04d380-0988-11eb-9c6e-5b265dcecb71.png)
 
@@ -57,7 +57,7 @@ Realizo primero el cambio ->
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95481094-e828ee00-098c-11eb-9e73-250b0b990453.png)
 
-y ahora actualizamos nuestro archivo
+Y ahora actualizamos nuestro archivo
 
 ```sh
 $ git pull origin master
@@ -71,7 +71,7 @@ Accedemos a GitHub y creamos un repositorio nuevo llamado "cheatsheet1" y en est
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95489909-c123e980-0997-11eb-9129-f1811ea83d48.png)
 
-y ahora haremos un push sobre un repositorio existente
+Y ahora haremos un push sobre un repositorio existente
 
 ```sh
 $ git remote add origin <url>
@@ -106,6 +106,8 @@ creamos un nuevo archivo y lo subimos a nuestro proyecto <nuevo.html>
 $ git fetch origin
 
 ```
+git fetch descargará el contenido remoto sin modificar el estado del repositorio local.
+En cambio, git pull descargará el contenido remoto y tratará inmediatamente de cambiar el estado del repositorio local para reflejar ese contenido.
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95496344-f7b23200-09a0-11eb-91b7-9c181f5386e1.png)
 
