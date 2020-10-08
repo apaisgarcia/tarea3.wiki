@@ -1,5 +1,7 @@
 
-# Tarea 2
+# Tarea 2 
+
+## Creamos commits , ramas y utilizamos push y pull
 
 
 Vamos a crear varios commits en la rama master para empezar a trabajar con la tarea.
