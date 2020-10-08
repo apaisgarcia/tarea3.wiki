@@ -85,11 +85,11 @@ Definimos un "remote" a nuestro repositorio local
 
 ```sh
 $ git remote -v
-$ git remote add <url>/\<nombre del reposotiorio.git>
+$ git remote add <url>
 $ git remote -v
 
 ```
-![imagen](https://user-images.githubusercontent.com/71660964/95493401-bae43c00-099c-11eb-8aa9-039321d33adb.png)
+
 
 Ahora vamos a 
 
