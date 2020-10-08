@@ -50,10 +50,15 @@ $ git log --all --oneline --decorate --graph
 
 Ahora realizo un commit desde mi GitHub y así actualizo mi repositorio del ordenador.
 
+
+Realizo primero el cambio -> 
+
+![imagen](https://user-images.githubusercontent.com/71660964/95481094-e828ee00-098c-11eb-9e73-250b0b990453.png)
+
+y ahora actualizamos nuestro archivo
+
 ```sh
 $ git pull origin master
 
 ```
-Realizo primero el cambio -> 
-
-![imagen](https://user-images.githubusercontent.com/71660964/95481094-e828ee00-098c-11eb-9e73-250b0b990453.png)
+![imagen](https://user-images.githubusercontent.com/71660964/95481416-4524a400-098d-11eb-8da3-92fc254ae54e.png)
