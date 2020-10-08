@@ -47,3 +47,10 @@ $ git log --all --oneline --decorate --graph
 
 ```
 ![imagen](https://user-images.githubusercontent.com/71660964/95480479-3d183480-098c-11eb-82fe-798268257c32.png)
+
+Ahora realizo un commit desde mi GitHub y así actualizo mi repositorio del ordenador.
+
+```sh
+$ git pull origin master
+
+```
